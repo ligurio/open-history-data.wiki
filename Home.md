@@ -8,7 +8,7 @@
   - ```sudo ./install_solr_service.sh solr-6.0.1.tgz```
   - ```service solr status```
   - ```sudo su - solr -c "/opt/solr/bin/solr create -c gettingstarted -n data_driven_schema_configs"```
-  - Open http://192.168.1.100:8983/solr/
+  - Open http://localhost:8983/solr/
 - Setup [Nutch](https://nutch.apache.org/) - https://wiki.apache.org/nutch/NutchTutorial
   - ```export ANT_OPTS="-Dhttp.proxyHost=proxy -Dhttp.proxyPort=8080"``` https://ant.apache.org/manual/proxy.html
   - ant
