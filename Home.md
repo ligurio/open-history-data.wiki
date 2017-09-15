@@ -1,8 +1,14 @@
 ## Setup custom web-search
 
 - ```apt-get install default-jdk default-jre ant```
-- ```export JAVAHOME=/usr/lib/jvm/java-8-openjdk-amd64/jre/bin/```
+- ```export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64/jre/bin/```
 - Setup [Solr](https://lucene.apache.org/solr/)
+  - Download http://www.us.apache.org/dist/lucene/solr/6.0.1/
+  - ```tar xzf solr-6.0.1.tgz solr-6.0.1/bin/install_solr_service.sh --strip-components=2```
+  - ```sudo ./install_solr_service.sh solr-6.0.1.tgz```
+  - ```service solr status```
+  - ```sudo su - solr -c "/opt/solr/bin/solr create -c gettingstarted -n data_driven_schema_configs"```
+  - Open http://192.168.1.100:8983/solr/
 - Setup [Nutch](https://nutch.apache.org/) - https://wiki.apache.org/nutch/NutchTutorial
   - ```export ANT_OPTS="-Dhttp.proxyHost=proxy -Dhttp.proxyPort=8080"``` https://ant.apache.org/manual/proxy.html
   - ant
@@ -48,16 +54,15 @@
 - Set your regex_urlfilter.xml. The regex_urlfilter.xml defines a set of include and exclude rules, which evaluates which urls from the crawldb will be fetched and indexed. The format of the rules is:
 ```
 ```
-
 - Crawling: ```bin/crawl urls/ testCrawl/ http://127.0.0.1:8888/solr/yourcore 1```
 - Validate: ```http://127.0.0.1:12888/solr/test/select?q=*%3A*&wt=json&indent=true```
 
-
-### How-to
+### Helpful documents
 
 - http://opensourceconnections.com/blog/2014/05/24/crawling-with-nutch/
-
-
+- https://wiki.apache.org/nutch/NutchTutorial
+- https://cwiki.apache.org/confluence/display/solr/Running+Solr
+- https://cwiki.apache.org/confluence/display/solr/Taking+Solr+to+Production
 
 ### Web-crawlers
 
