@@ -1,6 +1,7 @@
 ## Setup custom web-search
 
 * [Apache Solr + Nutch](solrnutch)
+* [Xapian](xapian)
 
 ### Web-crawlers
 
