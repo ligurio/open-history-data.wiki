@@ -12,3 +12,5 @@
 - Heritrix - http://crawler.archive.org/
 - Web-archive https://webarchive.jira.com/wiki/spaces/Heritrix/overview
 - http://www.crawl-anywhere.com/
+
+- [Simple web crawler](https://gist.github.com/debrice/a34563fb078d9d2d15e8)
