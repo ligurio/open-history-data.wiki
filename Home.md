@@ -1,3 +1,6 @@
+- https://wiby.me/about.html
+
+
 ## Setup custom web-search
 
 * [Apache Solr + Nutch](solrnutch)
