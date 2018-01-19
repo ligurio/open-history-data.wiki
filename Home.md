@@ -1,5 +1,6 @@
 - https://wiby.me/about.html
 - https://www.monkey.org/~provos/crawl/
+- http://www.aosabook.org/en/500L/a-web-crawler-with-asyncio-coroutines.html
 
 ## Setup custom web-search
 
