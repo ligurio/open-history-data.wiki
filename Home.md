@@ -5,7 +5,7 @@
 ## Setup custom web-search
 
 * [Apache Solr + Nutch](solrnutch)
-* [Xapian](xapian)
+* [Xapian](xapian) - Аксенов пишет что этот движок уже умер и есть только два opensource движка: sphinx и lucene
 
 ### Web-crawlers
 
