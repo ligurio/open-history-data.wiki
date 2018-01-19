@@ -17,3 +17,17 @@
 - http://www.crawl-anywhere.com/
 
 - [Simple web crawler](https://gist.github.com/debrice/a34563fb078d9d2d15e8)
+
+### Sphinx
+
+- wget as a crawler and sphinx as search engine https://www.ivinco.com/blog/using-wget-as-a-simple-web-crawler-for-sphinx-search-engine/
+
+```
+$ pkg_add postgresql-server
+$ wget -c http://sphinxsearch.com/files/sphinx-2.2.10-release.tar.gz
+$ tar xzvf sphinx-2.2.10-release.tar.gz
+$ cd sphinx-2.2.10-release
+$ ./configure --with-pgsql --with-pgsql-includes=/usr/local/include/postgesql/server/ --with-pgsql-libs=/usr/local/lib/postgresql/
+$ make install
+/usr/local/bin/searchd -h
+```
