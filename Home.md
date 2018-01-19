@@ -21,14 +21,12 @@
 
 ### Sphinx
 
+- [Manticore](https://github.com/manticoresoftware/manticore)
 - wget as a crawler and sphinx as search engine https://www.ivinco.com/blog/using-wget-as-a-simple-web-crawler-for-sphinx-search-engine/
+- http://sphinxsearch.com/docs/current.html
+- https://pypi.python.org/pypi/sphinxsearch/0.1
 
 ```
-$ pkg_add postgresql-server
-$ wget -c http://sphinxsearch.com/files/sphinx-2.2.10-release.tar.gz
-$ tar xzvf sphinx-2.2.10-release.tar.gz
-$ cd sphinx-2.2.10-release
-$ ./configure --with-pgsql --with-pgsql-includes=/usr/local/include/postgesql/server/ --with-pgsql-libs=/usr/local/lib/postgresql/
-$ make install
+$ pkg_add sphinx--pgsql
 /usr/local/bin/searchd -h
 ```
