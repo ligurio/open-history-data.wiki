@@ -25,6 +25,7 @@
 - wget as a crawler and sphinx as search engine https://www.ivinco.com/blog/using-wget-as-a-simple-web-crawler-for-sphinx-search-engine/
 - http://sphinxsearch.com/docs/current.html
 - https://pypi.python.org/pypi/sphinxsearch/0.1
+- python client https://github.com/grangier/sphinxapi/blob/master/sphinxapi.py
 
 ```
 $ pkg_add sphinx--pgsql
