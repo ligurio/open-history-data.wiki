@@ -9,6 +9,7 @@
 
 ### Web-crawlers
 
+- https://curl.haxx.se/libcurl/c/crawler.html
 - Solr 5+ DOES in fact now do web crawling! http://lucene.apache.org/solr/
 - Nutch - http://lucene.apache.org/nutch/
 - Websphinx - http://www.cs.cmu.edu/~rcm/websphinx/
