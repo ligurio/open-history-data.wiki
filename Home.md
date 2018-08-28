@@ -32,3 +32,21 @@
 $ pkg_add sphinx--pgsql
 /usr/local/bin/searchd -h
 ```
+
+### Технологии:
+
+- http://www.yacyweb.de/
+- https://censys.io/about
+- Lucene, Solr, Sphinx, Xapian, Indri
+- https://github.com/blevesearch/bleve
+- FamilySearch https://familysearch.org/developers/
+- Javascript https://github.com/FamilySearch/fs-js-lite
+
+- как искать - http://www.genealogyintime.com/GenealogyResources/Articles/a_guide_to_performing_online_genealogy_searches_page01.html
+- https://web.archive.org/web/20160324121529/http://codavr.ru/
+- http://ljsearch.org/?hl=ru
+- http://jeka.by/post/1014/google-search-engine
+- http://tutorialzine.com/2010/09/google-powered-site-search-ajax-jquery/
+- https://developers.google.com/custom-search/docs/tutorial/implementingsearchbox?hl=ru
+
+[Можно ли узнать свою родословную за три минуты?](http://genealog-expert.ru/mozhno-li-uznat-svoyu-rodoslovnuyu-za-tri-minutyi.html)
