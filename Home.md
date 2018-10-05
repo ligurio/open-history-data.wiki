@@ -9,6 +9,7 @@
 
 ### Web-crawlers
 
+- Go: https://git.autistici.org/ale/crawl/
 - https://github.com/Stazer/Crawler
 - https://curl.haxx.se/libcurl/c/crawler.html
 - Solr 5+ DOES in fact now do web crawling! http://lucene.apache.org/solr/
