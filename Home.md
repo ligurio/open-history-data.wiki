@@ -6,14 +6,11 @@
 - swish-e http://www.esa.org/tiee/search/html/spider.html
 - sphinx http://sphinxsearch.com/docs/current.html
 
-
-## Setup custom web-search
-
-* [Apache Solr + Nutch](solrnutch)
-* [Xapian](xapian) - Аксенов пишет что этот движок уже умер и есть только два opensource движка: sphinx и lucene
-
 ### Web-crawlers
 
+- [Apache Solr + Nutch](solrnutch)
+- [Xapian](xapian) - Аксенов пишет что этот движок уже умер и есть только два opensource движка: sphinx и lucene
+- harvest http://harvest.sourceforge.net/harvest/doc/index.html
 - https://wiby.me/about.html
 - Go: https://git.autistici.org/ale/crawl/
 - https://github.com/Stazer/Crawler
@@ -26,9 +23,6 @@
 - Web-archive https://webarchive.jira.com/wiki/spaces/Heritrix/overview
 - http://www.crawl-anywhere.com/
 - [Simple web crawler](https://gist.github.com/debrice/a34563fb078d9d2d15e8)
-
-### Sphinx
-
 - [Manticore](https://github.com/manticoresoftware/manticore)
 - [wget as a crawler and sphinx as search engine](https://www.ivinco.com/blog/using-wget-as-a-simple-web-crawler-for-sphinx-search-engine/)
 - http://sphinxsearch.com/docs/current.html
