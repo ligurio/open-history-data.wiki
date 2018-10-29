@@ -1,6 +1,11 @@
-- https://wiby.me/about.html
+### C
+
+- https://curl.haxx.se/libcurl/c/crawler.html
 - https://www.monkey.org/~provos/crawl/
 - http://www.aosabook.org/en/500L/a-web-crawler-with-asyncio-coroutines.html
+- swish-e http://www.esa.org/tiee/search/html/spider.html
+- sphinx http://sphinxsearch.com/docs/current.html
+
 
 ## Setup custom web-search
 
@@ -9,6 +14,7 @@
 
 ### Web-crawlers
 
+- https://wiby.me/about.html
 - Go: https://git.autistici.org/ale/crawl/
 - https://github.com/Stazer/Crawler
 - https://curl.haxx.se/libcurl/c/crawler.html
@@ -19,7 +25,6 @@
 - Heritrix - http://crawler.archive.org/
 - Web-archive https://webarchive.jira.com/wiki/spaces/Heritrix/overview
 - http://www.crawl-anywhere.com/
-- swish-e http://www.esa.org/tiee/search/html/spider.html
 - [Simple web crawler](https://gist.github.com/debrice/a34563fb078d9d2d15e8)
 
 ### Sphinx
