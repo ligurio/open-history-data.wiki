@@ -19,7 +19,7 @@
 - Heritrix - http://crawler.archive.org/
 - Web-archive https://webarchive.jira.com/wiki/spaces/Heritrix/overview
 - http://www.crawl-anywhere.com/
-
+- swish-e http://www.esa.org/tiee/search/html/spider.html
 - [Simple web crawler](https://gist.github.com/debrice/a34563fb078d9d2d15e8)
 
 ### Sphinx
