@@ -8,6 +8,7 @@
 
 ### Web-crawlers
 
+- swish-e http://www.esa.org/tiee/search/html/spider.html
 - [Apache Solr + Nutch](solrnutch)
 - [Xapian](xapian) - Аксенов пишет что этот движок уже умер и есть только два opensource движка: sphinx и lucene
 - harvest http://harvest.sourceforge.net/harvest/doc/index.html
