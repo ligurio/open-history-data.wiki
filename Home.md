@@ -13,7 +13,6 @@
 - [Xapian](xapian) - Аксенов пишет что этот движок уже умер и есть только два opensource движка: sphinx и lucene
 - harvest http://harvest.sourceforge.net/harvest/doc/index.html
 - https://wiby.me/about.html
-- Go: https://git.autistici.org/ale/crawl/
 - https://github.com/Stazer/Crawler
 - https://curl.haxx.se/libcurl/c/crawler.html
 - Solr 5+ DOES in fact now do web crawling! http://lucene.apache.org/solr/
@@ -26,9 +25,12 @@
 - [Simple web crawler](https://gist.github.com/debrice/a34563fb078d9d2d15e8)
 - [Manticore](https://github.com/manticoresoftware/manticore)
 - [wget as a crawler and sphinx as search engine](https://www.ivinco.com/blog/using-wget-as-a-simple-web-crawler-for-sphinx-search-engine/)
-- http://sphinxsearch.com/docs/current.html
-- https://pypi.python.org/pypi/sphinxsearch/0.1
-- python client https://github.com/grangier/sphinxapi/blob/master/sphinxapi.py
+- Go https://github.com/PuerkitoBio/gocrawl
+- Go: https://git.autistici.org/ale/crawl/
+- Sphinx
+  - http://sphinxsearch.com/docs/current.html
+  - https://pypi.python.org/pypi/sphinxsearch/0.1
+  - python client https://github.com/grangier/sphinxapi/blob/master/sphinxapi.py
 
 ```
 $ pkg_add sphinx--pgsql
