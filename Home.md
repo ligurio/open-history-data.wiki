@@ -27,6 +27,7 @@
 - [wget as a crawler and sphinx as search engine](https://www.ivinco.com/blog/using-wget-as-a-simple-web-crawler-for-sphinx-search-engine/)
 - Go https://github.com/PuerkitoBio/gocrawl
 - Go: https://git.autistici.org/ale/crawl/
+- Go: https://github.com/temoto/heroshi
 - Sphinx
   - http://sphinxsearch.com/docs/current.html
   - https://pypi.python.org/pypi/sphinxsearch/0.1
