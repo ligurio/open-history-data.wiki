@@ -6,6 +6,11 @@
 - swish-e http://www.esa.org/tiee/search/html/spider.html
 - sphinx http://sphinxsearch.com/docs/current.html
 
+### Go
+
+- https://github.com/gocolly/colly
+- https://github.com/jivesearch/jivesearch
+
 ### Web-crawlers
 
 - swish-e http://www.esa.org/tiee/search/html/spider.html
